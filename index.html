@@ -1,0 +1,1848 @@
+<!doctype html>
+<html lang="fr">
+    <head>
+        <meta charset="utf-8" />
+        <meta name="viewport" content="width=device-width,initial-scale=1" />
+        <meta name="description" content="Toute la gamme Red Bull : Energy Drink, Sugarfree, Zero, éditions fruitées et Organics." />
+        <meta name="theme-color" content="#04091a" />
+        <title>Red Bull — Toute la gamme</title>
+        <style>
+            :root {
+                --bg: #04091a;
+                --panel: #0b1630;
+                --line: #1d2c4d;
+                --txt: #eef2f9;
+                --muted: #93a3b8;
+                --red: #e01b3c;
+                --gold: #f5c542;
+            }
+            * {
+                box-sizing: border-box;
+                margin: 0;
+                padding: 0;
+            }
+            html {
+                scroll-behavior: smooth;
+            }
+            body {
+                background: var(--bg);
+                color: var(--txt);
+                font:
+                    16px/1.6 system-ui,
+                    -apple-system,
+                    'Segoe UI',
+                    Roboto,
+                    sans-serif;
+                overflow-x: hidden;
+            }
+            body::before {
+                content: '';
+                position: fixed;
+                inset: 0;
+                z-index: -1;
+                background:
+                    radial-gradient(700px 380px at 12% -5%, #1b3a7a55, transparent 70%),
+                    radial-gradient(600px 400px at 92% 8%, #e01b3c33, transparent 70%),
+                    radial-gradient(800px 500px at 50% 110%, #0b2a6655, transparent 70%);
+            }
+            a {
+                color: inherit;
+            }
+            nav {
+                position: sticky;
+                top: 0;
+                z-index: 9;
+                display: flex;
+                justify-content: space-between;
+                align-items: center;
+                gap: 14px;
+                padding: 13px clamp(16px, 5vw, 34px);
+                background: #04091ad9;
+                backdrop-filter: blur(12px);
+                border-bottom: 1px solid var(--line);
+            }
+            .logo {
+                font-weight: 800;
+                font-size: 1.1rem;
+                letter-spacing: -0.03em;
+                text-decoration: none;
+            }
+            .logo b {
+                color: var(--red);
+            }
+            .links {
+                display: flex;
+                gap: 18px;
+                flex-wrap: wrap;
+            }
+            .links a {
+                color: var(--muted);
+                text-decoration: none;
+                font-size: 0.82rem;
+                transition: color 0.2s;
+            }
+            .links a:hover {
+                color: #fff;
+            }
+            .hero {
+                max-width: 1080px;
+                margin: 0 auto;
+                padding: clamp(36px, 7vw, 84px) clamp(16px, 5vw, 34px) 54px;
+                display: grid;
+                grid-template-columns: 1.15fr 0.85fr;
+                gap: 36px;
+                align-items: center;
+            }
+            .eyebrow {
+                font-size: 0.7rem;
+                letter-spacing: 0.22em;
+                text-transform: uppercase;
+                color: var(--gold);
+                font-weight: 700;
+            }
+            h1 {
+                font-size: clamp(2.5rem, 6vw, 4rem);
+                line-height: 1.02;
+                letter-spacing: -0.04em;
+                margin: 12px 0 16px;
+            }
+            h1 span {
+                color: var(--red);
+            }
+            .lede {
+                color: var(--muted);
+                max-width: 44ch;
+                margin-bottom: 26px;
+            }
+            .hero-cta {
+                display: flex;
+                gap: 10px;
+                flex-wrap: wrap;
+                margin-bottom: 30px;
+            }
+            .btn {
+                display: inline-block;
+                padding: 12px 22px;
+                border-radius: 999px;
+                background: linear-gradient(135deg, var(--red), #8f0f26);
+                color: #fff;
+                text-decoration: none;
+                font-weight: 700;
+                font-size: 0.87rem;
+                box-shadow: 0 14px 28px -12px #e01b3ccc;
+                transition:
+                    transform 0.2s,
+                    box-shadow 0.2s;
+            }
+            .btn:hover {
+                transform: translateY(-2px);
+                box-shadow: 0 18px 32px -12px #e01b3ce6;
+            }
+            .btn.ghost {
+                background: transparent;
+                border: 1px solid var(--line);
+                color: var(--txt);
+                box-shadow: none;
+            }
+            .btn.ghost:hover {
+                border-color: #3a5590;
+            }
+            .hero-stats {
+                list-style: none;
+                display: flex;
+                gap: 28px;
+                flex-wrap: wrap;
+            }
+            .hero-stats b {
+                display: block;
+                font-size: 1.4rem;
+                letter-spacing: -0.02em;
+            }
+            .hero-stats li {
+                font-size: 0.7rem;
+                color: var(--muted);
+                text-transform: uppercase;
+                letter-spacing: 0.1em;
+            }
+            .hero-art {
+                position: relative;
+                height: 330px;
+                display: flex;
+                justify-content: center;
+                align-items: center;
+            }
+            .hero-photo {
+                position: relative;
+                z-index: 2;
+                display: block;
+                width: 100%;
+                max-width: 430px;
+                height: auto;
+                border-radius: 18px;
+                box-shadow: 0 30px 60px -28px #000;
+            }
+            .halo {
+                position: absolute;
+                width: 330px;
+                height: 330px;
+                border-radius: 50%;
+                background: radial-gradient(circle, #e01b3c66, #e01b3c0d 55%, transparent 70%);
+                filter: blur(6px);
+            }
+            .hero-art::after {
+                content: '';
+                position: absolute;
+                bottom: 6px;
+                width: 300px;
+                height: 26px;
+                border-radius: 50%;
+                background: radial-gradient(#000000cc, transparent 70%);
+                filter: blur(7px);
+                z-index: 1;
+            }
+            section {
+                max-width: 1080px;
+                margin: 0 auto;
+                padding: 0 clamp(16px, 5vw, 34px) 26px;
+                scroll-margin-top: 72px;
+            }
+            .sec-head {
+                display: flex;
+                align-items: baseline;
+                justify-content: space-between;
+                gap: 12px;
+                flex-wrap: wrap;
+                border-top: 1px solid var(--line);
+                padding-top: 24px;
+                margin: 20px 0 16px;
+            }
+            h2 {
+                font-size: clamp(1.25rem, 3vw, 1.6rem);
+                letter-spacing: -0.025em;
+            }
+            .sec-head p {
+                font-size: 0.78rem;
+                color: var(--muted);
+            }
+            .grid {
+                display: grid;
+                gap: 12px;
+                grid-template-columns: repeat(auto-fill, minmax(245px, 1fr));
+            }
+            .card {
+                display: grid;
+                grid-template-columns: auto 1fr;
+                gap: 4px 14px;
+                align-items: center;
+                padding: 16px;
+                border: 1px solid var(--line);
+                border-radius: 16px;
+                background: linear-gradient(180deg, #0e1b38, #091326);
+                transition:
+                    transform 0.2s,
+                    border-color 0.2s;
+            }
+            .card:hover {
+                transform: translateY(-3px);
+                border-color: #3a5590;
+            }
+            .card h3 {
+                font-size: 0.95rem;
+                display: flex;
+                align-items: center;
+                gap: 8px;
+                flex-wrap: wrap;
+            }
+            .card p {
+                font-size: 0.79rem;
+                color: var(--muted);
+            }
+            .pill {
+                font: 700 0.58rem/1.6 system-ui;
+                letter-spacing: 0.09em;
+                text-transform: uppercase;
+                padding: 1px 7px;
+                border-radius: 999px;
+                background: #ffffff12;
+                border: 1px solid #ffffff1f;
+                color: #cbd5e1;
+                white-space: nowrap;
+            }
+            .can {
+                position: relative;
+                flex: none;
+                display: flex;
+                flex-direction: column;
+                justify-content: center;
+                align-items: center;
+                gap: 0.16em;
+                padding-bottom: 5%;
+                width: var(--w, 40px);
+                height: var(--h, 120px);
+                overflow: hidden;
+                border-radius: 14px 14px 16px 16px/7px 7px 10px 10px;
+                background:
+                    linear-gradient(100deg, #0000 30%, #ffffff66 44%, #ffffffcc 49%, #ffffff26 57%, #0000 71%),
+                    linear-gradient(90deg, #00000059, #0000 24%, #ffffff33 41%, #ffffff59 48%, #ffffff14 56%, #00000038 82%, #00000073),
+                    repeating-linear-gradient(90deg, #0000 0 2px, #0000000d 2px 3px),
+                    linear-gradient(180deg, #00000073, #0000 13%, #0000 86%, #00000085),
+                    linear-gradient(var(--c), var(--c2, var(--c))) 0 11%/100% 78% no-repeat,
+                    linear-gradient(90deg, #37414c, #8e99a8 14%, #e3eaf4 33%, #fff 44%, #e8eef7 54%, #bac4d2 70%, #7c8796 87%, #3a444f);
+                box-shadow:
+                    inset 0 1px 0 #ffffffb3,
+                    inset -3px 0 6px #0000004d,
+                    inset 3px 0 6px #ffffff33,
+                    0 18px 24px -16px #000000d9;
+                transition: transform 0.3s;
+            }
+            .can b {
+                font-size: calc(var(--w, 40px) * 0.19);
+                font-weight: 800;
+                letter-spacing: -0.03em;
+                line-height: 1;
+                color: #fff;
+                text-shadow: 0 1px 2px #0000008c;
+                white-space: nowrap;
+            }
+            .can i {
+                font-style: normal;
+                font-size: max(2.6px, calc(var(--w, 40px) * 0.062));
+                letter-spacing: 0.14em;
+                text-transform: uppercase;
+                color: #ffffffd9;
+                text-shadow: 0 1px 1px #00000073;
+            }
+            .can::before {
+                content: '';
+                position: absolute;
+                inset: 0 0 auto;
+                height: 8.5%;
+                z-index: 2;
+                background:
+                    radial-gradient(30% 45% at 52% 52%, #aeb9c6 45%, #d6dee8 60%, #0000 63%),
+                    linear-gradient(180deg, #f4f8fc, #ccd5e1 38%, #99a4b2 70%, #7a8594);
+                box-shadow:
+                    0 1px 2px #00000099,
+                    inset 0 -1px 0 #ffffff4d;
+            }
+            .editions {
+                grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+            }
+            .editions .card {
+                grid-template-columns: 1fr;
+                justify-items: center;
+                text-align: center;
+                gap: 8px;
+                padding: 22px 12px 18px;
+                background: radial-gradient(120% 85% at 50% 0, color-mix(in srgb, var(--c) 30%, transparent), #091326 72%);
+            }
+            .editions .card .can {
+                --w: 46px;
+                --h: 136px;
+            }
+            .editions .card:hover .can {
+                transform: translateY(-6px) rotate(-4deg);
+            }
+            .editions h3 {
+                justify-content: center;
+                font-size: 0.9rem;
+            }
+            .stats {
+                display: grid;
+                grid-template-columns: repeat(auto-fit, minmax(148px, 1fr));
+                gap: 12px;
+                margin-bottom: 30px;
+            }
+            .stat {
+                padding: 18px;
+                border: 1px solid var(--line);
+                border-radius: 16px;
+                background: linear-gradient(180deg, #0e1b38, #091326);
+            }
+            .stat b {
+                display: block;
+                font-size: 1.55rem;
+                letter-spacing: -0.03em;
+                line-height: 1.2;
+            }
+            .stat span {
+                font-size: 0.68rem;
+                text-transform: uppercase;
+                letter-spacing: 0.1em;
+                color: var(--muted);
+            }
+            details {
+                border: 1px solid var(--line);
+                border-radius: 14px;
+                background: var(--panel);
+                padding: 14px 16px;
+                margin-bottom: 8px;
+            }
+            summary {
+                list-style: none;
+                cursor: pointer;
+                font-size: 0.88rem;
+                font-weight: 600;
+                display: flex;
+                justify-content: space-between;
+                gap: 12px;
+            }
+            summary::-webkit-details-marker {
+                display: none;
+            }
+            summary::after {
+                content: '+';
+                color: var(--red);
+                font-weight: 800;
+            }
+            details[open] summary::after {
+                content: '–';
+            }
+            details p {
+                color: var(--muted);
+                font-size: 0.83rem;
+                margin-top: 8px;
+                max-width: 70ch;
+            }
+            footer {
+                border-top: 1px solid var(--line);
+                margin-top: 20px;
+                padding: 26px clamp(16px, 5vw, 34px) 34px;
+                text-align: center;
+                font-size: 0.74rem;
+                color: #64748b;
+            }
+            footer b {
+                color: var(--muted);
+                font-weight: 600;
+            }
+            /* --- Vente --- */
+            [hidden] {
+                display: none !important;
+            }
+            [data-open-cart],
+            button.btn {
+                cursor: pointer;
+                font-family: inherit;
+                border: 0;
+            }
+            .card .can {
+                grid-row: 1 / span 2;
+                align-self: center;
+            }
+            .card > div:nth-child(2) {
+                grid-column: 2;
+                grid-row: 1;
+                min-width: 0;
+            }
+            .buy {
+                grid-column: 2;
+                grid-row: 2;
+                display: flex;
+                align-items: center;
+                justify-content: space-between;
+                gap: 10px;
+                margin-top: 4px;
+            }
+            .buy b {
+                font-size: 0.92rem;
+                letter-spacing: -0.01em;
+            }
+            .buy button {
+                border: 1px solid #ffffff2b;
+                background: #ffffff12;
+                color: #fff;
+                font: 600 0.7rem/1 system-ui;
+                padding: 6px 10px;
+                border-radius: 999px;
+                cursor: pointer;
+                white-space: nowrap;
+                transition:
+                    background 0.2s,
+                    border-color 0.2s;
+            }
+            .buy button:hover {
+                background: var(--red);
+                border-color: var(--red);
+            }
+            .editions .card .can,
+            .editions .card > div:nth-child(2),
+            .editions .buy {
+                grid-column: 1;
+                grid-row: auto;
+            }
+            .editions .buy {
+                justify-content: center;
+                gap: 12px;
+                width: 100%;
+            }
+            .reassure {
+                max-width: 1080px;
+                margin: 0 auto;
+                padding: 0 clamp(16px, 5vw, 34px) 6px;
+                display: grid;
+                grid-template-columns: repeat(auto-fit, minmax(175px, 1fr));
+                gap: 8px;
+            }
+            .reassure > div {
+                display: flex;
+                align-items: center;
+                gap: 9px;
+                font-size: 0.7rem;
+                color: var(--muted);
+                line-height: 1.4;
+                border: 1px solid var(--line);
+                border-radius: 12px;
+                padding: 9px 11px;
+                background: #0b163055;
+            }
+            .reassure b {
+                color: var(--txt);
+                font-size: 0.76rem;
+            }
+            .reassure span {
+                font-size: 1rem;
+            }
+            .ph {
+                flex: none;
+                display: block;
+                width: 66px;
+                height: 88px;
+                object-fit: cover;
+                border-radius: 10px;
+                background: #05080f;
+                box-shadow: 0 14px 22px -14px #000d;
+                grid-row: 1 / span 2;
+                align-self: center;
+            }
+            .editions .ph {
+                width: 86px;
+                height: 114px;
+                grid-row: auto;
+                grid-column: 1;
+                justify-self: center;
+            }
+            .ph.lime {
+                filter: hue-rotate(18deg) saturate(1.1);
+            }
+            .ph.gold {
+                filter: hue-rotate(28deg) saturate(1.15);
+            }
+            .ph.pale {
+                filter: hue-rotate(-14deg) brightness(1.05);
+            }
+            .ph.grey {
+                filter: grayscale(1) brightness(1.05);
+            }
+            .ph.cola {
+                filter: sepia(0.85) saturate(1.7) brightness(0.6);
+            }
+            .buy small {
+                display: block;
+                font-size: 0.61rem;
+                font-weight: 500;
+                color: #8d9bb0;
+                margin-top: 2px;
+                white-space: nowrap;
+            }
+            .buy .stock {
+                display: block;
+                font-size: 0.61rem;
+                color: #6ee7a8;
+                font-weight: 500;
+            }
+            .legal-box {
+                border: 1px solid var(--line);
+                border-radius: 12px;
+                padding: 10px 12px;
+                background: #ffffff08;
+                font-size: 0.76rem;
+                color: var(--muted);
+            }
+            .legal-box b {
+                color: #fff;
+                font-size: 0.79rem;
+            }
+            .legal-box ul {
+                margin: 6px 0 4px 16px;
+                display: grid;
+                gap: 2px;
+                font-size: 0.75rem;
+            }
+            .check {
+                display: flex !important;
+                align-items: flex-start;
+                gap: 8px;
+                font-size: 0.74rem !important;
+                color: var(--muted);
+                line-height: 1.45;
+            }
+            .check input {
+                margin-top: 2px;
+                accent-color: var(--red);
+                width: 15px;
+                height: 15px;
+                flex: none;
+            }
+            .details-grid {
+                display: grid;
+                gap: 8px;
+            }
+            .details-grid details {
+                scroll-margin-top: 80px;
+            }
+            .details-grid ul {
+                margin: 8px 0 0 18px;
+                color: var(--muted);
+                font-size: 0.79rem;
+                display: grid;
+                gap: 4px;
+            }
+            .details-grid p + p {
+                margin-top: 6px;
+            }
+            .foot-links {
+                display: flex;
+                gap: 14px;
+                justify-content: center;
+                flex-wrap: wrap;
+                margin-bottom: 12px;
+            }
+            footer a {
+                color: var(--muted);
+                text-decoration: none;
+                border-bottom: 1px solid #ffffff1f;
+            }
+            footer a:hover {
+                color: #fff;
+            }
+            .steps4 {
+                list-style: none;
+                display: grid;
+                grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+                gap: 10px;
+                margin-bottom: 16px;
+            }
+            .steps4 li {
+                border: 1px solid var(--line);
+                border-radius: 16px;
+                padding: 16px;
+                background: linear-gradient(180deg, #0e1b38, #091326);
+            }
+            .steps4 b {
+                display: inline-grid;
+                place-items: center;
+                width: 24px;
+                height: 24px;
+                border-radius: 50%;
+                background: #e01b3c22;
+                color: #ff8ea1;
+                border: 1px solid #e01b3c55;
+                font-size: 0.72rem;
+                margin-bottom: 8px;
+            }
+            .steps4 h3 {
+                font-size: 0.88rem;
+                margin-bottom: 2px;
+            }
+            .steps4 p {
+                font-size: 0.77rem;
+                color: var(--muted);
+            }
+            .cart-fab {
+                position: fixed;
+                right: 18px;
+                bottom: 18px;
+                z-index: 8;
+                display: flex;
+                align-items: center;
+                gap: 9px;
+                padding: 12px 17px;
+                border: 0;
+                border-radius: 999px;
+                cursor: pointer;
+                color: #fff;
+                font: 700 0.82rem/1 system-ui;
+                background: linear-gradient(135deg, #e01b3c, #8f0f26);
+                box-shadow: 0 16px 30px -12px #e01b3ccc;
+            }
+            .cart-fab b {
+                background: #ffffff26;
+                border-radius: 999px;
+                padding: 3px 7px;
+                font-size: 0.7rem;
+            }
+            .cart-fab:hover {
+                filter: brightness(1.09);
+            }
+            dialog#shop {
+                width: min(560px, calc(100% - 22px));
+                max-height: 88vh;
+                overflow: auto;
+                border: 1px solid #2a3c66;
+                border-radius: 20px;
+                padding: 22px;
+                background: linear-gradient(180deg, #0d1a36, #081123);
+                color: var(--txt);
+                box-shadow: 0 40px 80px -30px #000;
+            }
+            dialog#shop::backdrop {
+                background: #02060fd9;
+                backdrop-filter: blur(4px);
+            }
+            .shop-head {
+                display: flex;
+                align-items: center;
+                justify-content: space-between;
+                gap: 10px;
+                margin-bottom: 14px;
+            }
+            .steps {
+                list-style: none;
+                display: flex;
+                gap: 5px;
+                flex-wrap: wrap;
+                font-size: 0.62rem;
+                text-transform: uppercase;
+                letter-spacing: 0.07em;
+            }
+            .steps li {
+                padding: 4px 9px;
+                border-radius: 999px;
+                border: 1px solid var(--line);
+                color: #7c8ba3;
+            }
+            .steps li.on {
+                color: #fff;
+                border-color: #e01b3c66;
+                background: #e01b3c22;
+            }
+            .x {
+                border: 0;
+                background: #ffffff10;
+                color: #fff;
+                width: 30px;
+                height: 30px;
+                border-radius: 50%;
+                font-size: 1.05rem;
+                cursor: pointer;
+                line-height: 1;
+                flex: none;
+            }
+            #shop h2 {
+                font-size: 1.1rem;
+                margin-bottom: 10px;
+            }
+            #cartList {
+                list-style: none;
+                display: grid;
+                gap: 6px;
+                margin-bottom: 12px;
+            }
+            #cartList li {
+                display: grid;
+                grid-template-columns: 1fr auto auto;
+                gap: 10px;
+                align-items: center;
+                font-size: 0.82rem;
+                padding: 8px 0;
+                border-bottom: 1px solid #ffffff0f;
+            }
+            .q {
+                display: flex;
+                align-items: center;
+                gap: 6px;
+            }
+            .q button {
+                width: 22px;
+                height: 22px;
+                border-radius: 50%;
+                border: 1px solid var(--line);
+                background: #ffffff0d;
+                color: #fff;
+                cursor: pointer;
+                line-height: 1;
+                font-size: 0.78rem;
+            }
+            .q b {
+                min-width: 16px;
+                text-align: center;
+                font-size: 0.78rem;
+            }
+            .l {
+                color: var(--muted);
+                min-width: 58px;
+                text-align: right;
+            }
+            #totals {
+                margin: 0 0 4px;
+            }
+            #totals div {
+                display: flex;
+                justify-content: space-between;
+                gap: 10px;
+                font-size: 0.83rem;
+                padding: 4px 0;
+                color: var(--muted);
+            }
+            #totals dd {
+                color: var(--txt);
+            }
+            #totals .grand {
+                border-top: 1px solid var(--line);
+                margin-top: 6px;
+                padding-top: 9px;
+                font-weight: 700;
+                color: #fff;
+                font-size: 0.95rem;
+            }
+            #totals .grand dd {
+                font-size: 1.08rem;
+            }
+            .muted {
+                color: var(--muted);
+                font-size: 0.83rem;
+                padding: 10px 0;
+            }
+            .note {
+                font-size: 0.71rem;
+                color: #7c8ba3;
+                margin: 6px 0 12px;
+                line-height: 1.5;
+            }
+            .btn.wide {
+                display: block;
+                width: 100%;
+                text-align: center;
+                border: 0;
+                cursor: pointer;
+                margin-top: 8px;
+                font-size: 0.84rem;
+            }
+            #stepForm,
+            #stepDone {
+                display: grid;
+                gap: 10px;
+            }
+            #stepForm label,
+            #stepForm fieldset {
+                display: grid;
+                gap: 5px;
+                font-size: 0.71rem;
+                color: var(--muted);
+                border: 0;
+                min-width: 0;
+            }
+            #stepForm input:not([type='radio']) {
+                width: 100%;
+                font: inherit;
+                font-size: 0.84rem;
+                color: #fff;
+                background: #ffffff0a;
+                border: 1px solid var(--line);
+                border-radius: 10px;
+                padding: 9px 11px;
+                min-width: 0;
+            }
+            #stepForm input:focus {
+                outline: 2px solid var(--red);
+                outline-offset: 1px;
+            }
+            #stepForm .two {
+                display: grid;
+                grid-template-columns: 1fr 1fr;
+                gap: 10px;
+            }
+            #stepForm .ship label {
+                display: flex;
+                align-items: center;
+                gap: 8px;
+                font-size: 0.8rem;
+                color: var(--txt);
+            }
+            #stepForm .ship b {
+                margin-left: auto;
+                color: #fff;
+                font-weight: 600;
+            }
+            #stepForm .row {
+                display: flex;
+                gap: 8px;
+                margin-top: 2px;
+            }
+            #stepForm .row .btn {
+                flex: 1;
+                border: 0;
+                cursor: pointer;
+                font-size: 0.83rem;
+                padding: 11px 14px;
+            }
+            .err {
+                color: #ff9aa9;
+                font-size: 0.77rem;
+                background: #e01b3c1a;
+                border: 1px solid #e01b3c55;
+                padding: 8px 10px;
+                border-radius: 10px;
+            }
+            .ok {
+                justify-self: start;
+                font-size: 0.64rem;
+                letter-spacing: 0.12em;
+                text-transform: uppercase;
+                color: #6ee7a8;
+                background: #22c55e1a;
+                border: 1px solid #22c55e55;
+                border-radius: 999px;
+                padding: 3px 9px;
+            }
+            #orderId {
+                font-size: 1.35rem;
+                letter-spacing: 0.02em;
+            }
+            #orderRecap {
+                display: grid;
+                gap: 4px;
+                margin: 6px 0;
+                font-size: 0.81rem;
+                color: var(--muted);
+            }
+            #orderRecap div {
+                display: flex;
+                justify-content: space-between;
+                gap: 10px;
+            }
+            #orderRecap div:last-child {
+                border-top: 1px solid var(--line);
+                padding-top: 6px;
+                color: #fff;
+                font-weight: 700;
+            }
+            @media (max-width: 800px) {
+                .hero {
+                    grid-template-columns: 1fr;
+                    text-align: center;
+                    padding-top: 26px;
+                    gap: 10px;
+                }
+                .hero-art {
+                    order: -1;
+                    height: 250px;
+                    transform: scale(0.82);
+                }
+                .lede {
+                    margin-inline: auto;
+                }
+                .hero-cta,
+                .hero-stats {
+                    justify-content: center;
+                }
+            }
+            @media (prefers-reduced-motion: reduce) {
+                * {
+                    animation: none !important;
+                    transition: none !important;
+                }
+            }
+        </style>
+    </head>
+    <body>
+        <nav>
+            <a class="logo" href="#top"><b>Red</b> Bull</a>
+            <div class="links">
+                <a href="#classiques">Classiques</a>
+                <a href="#editions">Éditions</a>
+                <a href="#organics">Organics</a>
+                <a href="#chiffres">Chiffres</a>
+                <a href="#commande">Commander</a>
+                <a href="#faq">FAQ</a>
+            </div>
+        </nav>
+
+        <header class="hero" id="top">
+            <div>
+                <p class="eyebrow">Depuis 1987 · Autriche</p>
+                <h1>Red Bull<br /><span>donne des ailes.</span></h1>
+                <p class="lede">
+                    Une seule canette, dix-huit déclinaisons : le goût original, les versions sans sucre, les éditions fruitées et la gamme Organics.
+                </p>
+                <div class="hero-cta">
+                    <a class="btn" href="#classiques">Explorer la gamme</a>
+                    <a class="btn ghost" href="#chiffres">Voir les chiffres</a>
+                </div>
+                <ul class="hero-stats">
+                    <li><b>80 mg</b> caféine</li>
+                    <li><b>250 ml</b> canette</li>
+                    <li><b>18</b> produits</li>
+                </ul>
+            </div>
+            <div class="hero-art" aria-hidden="true">
+                <div class="halo"></div>
+                <img class="hero-photo" src="images/hero.jpg" alt="" width="1392" height="752" decoding="async" />
+            </div>
+        </header>
+
+        <div class="reassure" aria-label="Nos engagements">
+            <div>
+                <span aria-hidden="true">🔒</span>
+                <div><b>Paiement sécurisé</b><br />simulé, carte jamais stockée</div>
+            </div>
+            <div>
+                <span aria-hidden="true">↩</span>
+                <div><b>14 jours</b><br />pour changer d'avis</div>
+            </div>
+            <div>
+                <span aria-hidden="true">🚚</span>
+                <div><b>Livraison suivie</b><br />offerte dès 25 €</div>
+            </div>
+            <div>
+                <span aria-hidden="true">€</span>
+                <div><b>Prix TTC</b><br />port affiché avant paiement</div>
+            </div>
+        </div>
+
+        <section id="classiques">
+            <div class="sec-head">
+                <h2>Les classiques</h2>
+                <p>Le goût qui a lancé la marque.</p>
+            </div>
+            <div class="grid">
+                <article class="card">
+                    <img
+                        class="ph"
+                        src="images/energy-drink.jpg"
+                        alt="Red Bull Energy Drink"
+                        width="880"
+                        height="1184"
+                        loading="lazy"
+                        decoding="async"
+                    />
+                    <div>
+                        <h3>Energy Drink <span class="pill">Original</span></h3>
+                        <p>Le goût original, 250 ml.</p>
+                    </div>
+                </article>
+                <article class="card">
+                    <img class="ph" src="images/sugarfree.jpg" alt="Red Bull Sugarfree" width="880" height="1184" loading="lazy" decoding="async" />
+                    <div>
+                        <h3>Sugarfree <span class="pill">Sans sucres</span></h3>
+                        <p>Les mêmes effets, sans sucres.</p>
+                    </div>
+                </article>
+                <article class="card">
+                    <img class="ph" src="images/zero.jpg" alt="Red Bull Zero" width="880" height="1184" loading="lazy" decoding="async" />
+                    <div>
+                        <h3>Zero <span class="pill">0 g</span></h3>
+                        <p>Zéro sucre, goût original.</p>
+                    </div>
+                </article>
+                <article class="card">
+                    <img class="ph" src="images/plus.jpg" alt="Red Bull Plus" width="880" height="1184" loading="lazy" decoding="async" />
+                    <div>
+                        <h3>Plus <span class="pill">Vitamines</span></h3>
+                        <p>Format 355 ml enrichi en vitamines.</p>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <section id="editions">
+            <div class="sec-head">
+                <h2>Les éditions</h2>
+                <p>Fruitées, colorées, parfois éphémères.</p>
+            </div>
+            <div class="editions grid">
+                <article class="card" style="--c: #d81e3e">
+                    <img
+                        class="ph"
+                        src="images/red.jpg"
+                        alt="Red Bull Red Edition pastèque"
+                        width="880"
+                        height="1184"
+                        loading="lazy"
+                        decoding="async"
+                    />
+                    <div>
+                        <h3>Red</h3>
+                        <p>Pastèque</p>
+                    </div>
+                </article>
+                <article class="card" style="--c: #f0b400">
+                    <img
+                        class="ph"
+                        src="images/yellow.jpg"
+                        alt="Red Bull Yellow Edition tropical"
+                        width="880"
+                        height="1184"
+                        loading="lazy"
+                        decoding="async"
+                    />
+                    <div>
+                        <h3>Yellow</h3>
+                        <p>Tropical</p>
+                    </div>
+                </article>
+                <article class="card" style="--c: #1e63c8">
+                    <img
+                        class="ph"
+                        src="images/blue.jpg"
+                        alt="Red Bull Blue Edition myrtille"
+                        width="880"
+                        height="1184"
+                        loading="lazy"
+                        decoding="async"
+                    />
+                    <div>
+                        <h3>Blue</h3>
+                        <p>Myrtille</p>
+                    </div>
+                </article>
+                <article class="card" style="--c: #2fa84f">
+                    <img
+                        class="ph"
+                        src="images/green.jpg"
+                        alt="Red Bull Green Edition kiwi pomme"
+                        width="880"
+                        height="1184"
+                        loading="lazy"
+                        decoding="async"
+                    />
+                    <div>
+                        <h3>Green</h3>
+                        <p>Kiwi &amp; pomme</p>
+                    </div>
+                </article>
+                <article class="card" style="--c: #f28c28">
+                    <img
+                        class="ph"
+                        src="images/peach.jpg"
+                        alt="Red Bull Peach Edition pêche nectarine"
+                        width="880"
+                        height="1184"
+                        loading="lazy"
+                        decoding="async"
+                    />
+                    <div>
+                        <h3>Peach</h3>
+                        <p>Pêche &amp; nectarine</p>
+                    </div>
+                </article>
+                <article class="card" style="--c: #c98a00">
+                    <img
+                        class="ph"
+                        src="images/amber.jpg"
+                        alt="Red Bull Amber Edition pomme"
+                        width="880"
+                        height="1184"
+                        loading="lazy"
+                        decoding="async"
+                    />
+                    <div>
+                        <h3>Amber</h3>
+                        <p>Pomme</p>
+                    </div>
+                </article>
+                <article class="card" style="--c: #4b8bbe">
+                    <img
+                        class="ph"
+                        src="images/coconut.jpg"
+                        alt="Red Bull Coconut Edition noix de coco"
+                        width="880"
+                        height="1184"
+                        loading="lazy"
+                        decoding="async"
+                    />
+                    <div>
+                        <h3>Coconut</h3>
+                        <p>Coco &amp; baies</p>
+                    </div>
+                </article>
+                <article class="card" style="--c: #00a3a3">
+                    <img class="ph" src="images/summer.jpg" alt="Red Bull Summer Edition" width="880" height="1184" loading="lazy" decoding="async" />
+                    <div>
+                        <h3>Summer</h3>
+                        <p>Édition limitée</p>
+                    </div>
+                </article>
+                <article class="card" style="--c: #7b3fa0">
+                    <img class="ph" src="images/winter.jpg" alt="Red Bull Winter Edition" width="880" height="1184" loading="lazy" decoding="async" />
+                    <div>
+                        <h3>Winter</h3>
+                        <p>Édition limitée</p>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <section id="organics">
+            <div class="sec-head">
+                <h2>Organics</h2>
+                <p>Sans caféine, à base d'ingrédients biologiques.</p>
+            </div>
+            <div class="grid">
+                <article class="card">
+                    <img
+                        class="ph lime"
+                        src="images/green.jpg"
+                        alt="Red Bull Organics Bitter Lemon"
+                        width="880"
+                        height="1184"
+                        loading="lazy"
+                        decoding="async"
+                    />
+                    <div>
+                        <h3>Bitter Lemon</h3>
+                        <p>250 ml · citron amer</p>
+                    </div>
+                </article>
+                <article class="card">
+                    <img
+                        class="ph gold"
+                        src="images/yellow.jpg"
+                        alt="Red Bull Organics Ginger Ale"
+                        width="880"
+                        height="1184"
+                        loading="lazy"
+                        decoding="async"
+                    />
+                    <div>
+                        <h3>Ginger Ale</h3>
+                        <p>250 ml · gingembre</p>
+                    </div>
+                </article>
+                <article class="card">
+                    <img
+                        class="ph pale"
+                        src="images/yellow.jpg"
+                        alt="Red Bull Organics Lemon"
+                        width="880"
+                        height="1184"
+                        loading="lazy"
+                        decoding="async"
+                    />
+                    <div>
+                        <h3>Lemon</h3>
+                        <p>250 ml · citron</p>
+                    </div>
+                </article>
+                <article class="card">
+                    <img
+                        class="ph grey"
+                        src="images/blue.jpg"
+                        alt="Red Bull Organics Tonic"
+                        width="880"
+                        height="1184"
+                        loading="lazy"
+                        decoding="async"
+                    />
+                    <div>
+                        <h3>Tonic</h3>
+                        <p>250 ml · tonic</p>
+                    </div>
+                </article>
+                <article class="card">
+                    <img
+                        class="ph cola"
+                        src="images/amber.jpg"
+                        alt="Red Bull Organics Cola"
+                        width="880"
+                        height="1184"
+                        loading="lazy"
+                        decoding="async"
+                    />
+                    <div>
+                        <h3>Cola</h3>
+                        <p>250 ml · cola</p>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <section id="chiffres">
+            <div class="sec-head">
+                <h2>L'énergie en chiffres</h2>
+                <p>Ce qu'il y a dans une canette de 250 ml.</p>
+            </div>
+            <div class="stats">
+                <div class="stat"><b>80 mg</b><span>Caféine</span></div>
+                <div class="stat"><b>27,5 g</b><span>Sucres</span></div>
+                <div class="stat"><b>B3 · B5 · B6 · B12</b><span>Vitamines</span></div>
+                <div class="stat"><b>250 ml</b><span>Format classique</span></div>
+            </div>
+        </section>
+
+        <section id="commande">
+            <div class="sec-head">
+                <h2>Commander en 4 étapes</h2>
+                <p>Prix TTC de démonstration · livraison offerte dès 25 €</p>
+            </div>
+            <ol class="steps4">
+                <li>
+                    <b>1</b>
+                    <h3>Choisir</h3>
+                    <p>Ajoutez vos canettes au panier depuis la gamme.</p>
+                </li>
+                <li>
+                    <b>2</b>
+                    <h3>Vérifier</h3>
+                    <p>Quantités et frais de port calculés automatiquement.</p>
+                </li>
+                <li>
+                    <b>3</b>
+                    <h3>Payer</h3>
+                    <p>Coordonnées, adresse et carte bancaire simulée.</p>
+                </li>
+                <li>
+                    <b>4</b>
+                    <h3>Recevoir</h3>
+                    <p>Numéro de commande et délai de livraison estimé.</p>
+                </li>
+            </ol>
+            <button class="btn" type="button" data-open-cart>Ouvrir mon panier</button>
+        </section>
+
+        <section id="infos">
+            <div class="sec-head">
+                <h2>Informations de vente</h2>
+                <p>Prix, livraison, retours, rétractation et données personnelles.</p>
+            </div>
+            <p class="note" style="margin-bottom: 12px">
+                Démonstration : aucune vente réelle n'est conclue et aucun paiement n'est encaissé. Les rubriques ci-dessous reprennent les
+                informations obligatoires d'une boutique en ligne ; les mentions entre crochets sont à compléter par l'exploitant avant toute
+                ouverture commerciale.
+            </p>
+            <div class="details-grid">
+                <details id="livraison">
+                    <summary>Livraison et frais de port</summary>
+                    <ul>
+                        <li>Expédition sous 1 jour ouvré après validation de la commande.</li>
+                        <li>Standard : 3 à 5 jours ouvrés — 4,90 €, offerte dès 25 € d'achat.</li>
+                        <li>Express : 1 à 2 jours ouvrés — 8,90 €.</li>
+                        <li>France métropolitaine uniquement dans cette démonstration ; suivi envoyé par e-mail (simulé).</li>
+                        <li>Les frais de port sont toujours affichés avant paiement, dans le récapitulatif.</li>
+                    </ul>
+                </details>
+                <details id="retours">
+                    <summary>Retours et remboursements</summary>
+                    <ul>
+                        <li>14 jours pour changer d'avis à compter de la réception, sans justification.</li>
+                        <li>
+                            Produits non ouverts, dans leur emballage d'origine ; les canettes ouvertes ne sont pas reprises pour des raisons
+                            d'hygiène.
+                        </li>
+                        <li>Remboursement intégral (produits et livraison standard) sous 14 jours après réception du retour.</li>
+                        <li>Frais de retour à la charge du client, sauf erreur de notre part ou produit défectueux.</li>
+                    </ul>
+                </details>
+                <details id="retractation">
+                    <summary>Droit de rétractation (14 jours)</summary>
+                    <p>
+                        Conformément aux articles L221-18 et suivants du code de la consommation, vous disposez de 14 jours à compter de la réception
+                        pour exercer votre droit de rétractation, sans motif ni pénalité.
+                    </p>
+                    <p>
+                        Pour l'exercer, écrivez à <b>retours@exemple.fr</b> avec votre numéro de commande, ou utilisez le formulaire type. Le
+                        remboursement intervient au plus tard 14 jours après votre notification, une fois le produit retourné.
+                    </p>
+                    <p>Exception : les denrées périssables et les produits scellés ouverts ne peuvent pas être retournés.</p>
+                </details>
+                <details id="cgv">
+                    <summary>Conditions générales de vente (CGV)</summary>
+                    <p>
+                        <b>Prix.</b> Les prix sont en euros, toutes taxes comprises, hors frais de port affichés avant paiement. Le prix au litre est
+                        indiqué sur chaque produit.
+                    </p>
+                    <p>
+                        <b>Commande.</b> La validation du panier puis du paiement vaut conclusion du contrat. Un récapitulatif permet de vérifier
+                        produits, quantités, livraison et total avant paiement.
+                    </p>
+                    <p>
+                        <b>Paiement.</b> Paiement par carte, simulé dans cette démonstration : aucun débit réel, aucune donnée bancaire complète
+                        conservée.
+                    </p>
+                    <p>
+                        <b>Livraison.</b> Délais indicatifs ci-dessus ; en cas de retard de plus de 30 jours, la commande peut être annulée et
+                        remboursée.
+                    </p>
+                    <p><b>Rétractation.</b> 14 jours à compter de la réception, voir la rubrique dédiée.</p>
+                    <p>
+                        <b>Garanties.</b> Garantie légale de conformité (2 ans) et garantie des vices cachés, conformément au code de la consommation
+                        et au code civil.
+                    </p>
+                    <p><b>Litiges.</b> Médiation de la consommation : [médiateur à désigner]. Droit français applicable.</p>
+                </details>
+                <details id="mentions">
+                    <summary>Mentions légales</summary>
+                    <ul>
+                        <li>Éditeur : [raison sociale], [forme juridique], [adresse], [SIRET], [TVA intracommunautaire].</li>
+                        <li>Contact : contact@exemple.fr — [téléphone].</li>
+                        <li>Directeur de la publication : [nom].</li>
+                        <li>Hébergeur : [nom et adresse de l'hébergeur].</li>
+                        <li>Site non officiel, non affilié à Red Bull GmbH ; la marque et les visuels appartiennent à leurs titulaires.</li>
+                    </ul>
+                </details>
+                <details id="donnees">
+                    <summary>Données personnelles (RGPD)</summary>
+                    <ul>
+                        <li>Responsable : [raison sociale]. Données collectées : e-mail, nom, adresse, contenu de la commande.</li>
+                        <li>Finalité : traiter et livrer la commande. Base légale : exécution du contrat.</li>
+                        <li>Destinataires : logistique et transporteur uniquement, aucune revente.</li>
+                        <li>Conservation : le temps de la démonstration puis suppression ; durée à paramétrer avant mise en ligne.</li>
+                        <li>
+                            Droits d'accès, de rectification, d'effacement, de portabilité et d'opposition sur simple demande à contact@exemple.fr.
+                            Réclamation possible auprès de la CNIL.
+                        </li>
+                    </ul>
+                </details>
+                <details id="cookies">
+                    <summary>Cookies et traceurs</summary>
+                    <p>
+                        Aucun cookie publicitaire ni traceur tiers n'est utilisé. Le panier est mémorisé dans le stockage local du navigateur et peut
+                        être effacé en vidant les données du site : aucun bandeau de consentement n'est donc nécessaire.
+                    </p>
+                </details>
+                <details id="securite">
+                    <summary>Sécurité et loyauté de la vente</summary>
+                    <ul>
+                        <li>Prix et frais calculés dans cette démonstration : aucune commande commerciale n'est transmise.</li>
+                        <li>Quantités, e-mail, code postal et format de carte vérifiés dans le navigateur.</li>
+                        <li>Aucune donnée bancaire complète transmise ni stockée ; seuls les 4 derniers chiffres sont conservés.</li>
+                        <li>Bouton de paiement explicite, récapitulatif complet et mention d'obligation de payer avant validation.</li>
+                    </ul>
+                </details>
+            </div>
+        </section>
+
+        <section id="faq">
+            <div class="sec-head">
+                <h2>Questions fréquentes</h2>
+                <p>Les réponses en un clic.</p>
+            </div>
+            <details>
+                <summary>Quelle est la différence entre Sugarfree et Zero ?</summary>
+                <p>Les deux sont sans sucres. Sugarfree mise sur un profil plus léger, Zero vise à retrouver le goût de l'original sans sucre.</p>
+            </details>
+            <details>
+                <summary>Combien de caféine dans une canette ?</summary>
+                <p>Environ 80 mg pour 250 ml, soit l'équivalent d'un café serré.</p>
+            </details>
+            <details>
+                <summary>Les éditions Summer et Winter restent-elles toute l'année ?</summary>
+                <p>Non : ce sont des éditions limitées, généralement disponibles le temps d'une saison.</p>
+            </details>
+            <details>
+                <summary>La gamme Organics contient-elle de la caféine ?</summary>
+                <p>Non, les Organics sont des sodas biologiques sans caféine.</p>
+            </details>
+            <details>
+                <summary>Combien de produits compte cette page ?</summary>
+                <p>Dix-huit : quatre classiques, neuf éditions et cinq Organics.</p>
+            </details>
+        </section>
+
+        <button class="cart-fab" id="cartBtn" type="button" aria-haspopup="dialog">
+            Panier <b id="cartCount">0</b> <span id="cartSum">0,00 €</span>
+        </button>
+
+        <dialog id="shop" aria-label="Panier et commande">
+            <div class="shop-head">
+                <ol class="steps">
+                    <li class="on">Panier</li>
+                    <li>Paiement</li>
+                    <li>Confirmation</li>
+                </ol>
+                <button class="x" id="closeShop" type="button" aria-label="Fermer">×</button>
+            </div>
+
+            <div id="stepCart">
+                <h2>Votre panier</h2>
+                <ul id="cartList"></ul>
+                <p class="muted" id="cartEmpty">Votre panier est vide. Ajoutez une canette depuis la gamme.</p>
+                <dl id="totals">
+                    <div>
+                        <dt>Sous-total</dt>
+                        <dd id="sub">0,00 €</dd>
+                    </div>
+                    <div>
+                        <dt>Livraison standard</dt>
+                        <dd id="ship">4,90 €</dd>
+                    </div>
+                    <div class="grand">
+                        <dt>Total</dt>
+                        <dd id="total">0,00 €</dd>
+                    </div>
+                </dl>
+                <p class="note">Livraison offerte dès 25 € d'achat. Prix TTC de démonstration.</p>
+                <button class="btn wide" id="toCheckout" type="button">Passer commande</button>
+            </div>
+
+            <form id="stepForm" novalidate>
+                <h2>Livraison et paiement</h2>
+                <div class="two">
+                    <label
+                        >E-mail<input name="email" type="email" required maxlength="120" autocomplete="email" placeholder="vous@exemple.fr"
+                    /></label>
+                    <label
+                        >Nom complet<input name="name" required minlength="3" maxlength="80" autocomplete="name" placeholder="Camille Martin"
+                    /></label>
+                </div>
+                <label
+                    >Adresse<input name="address" required minlength="5" maxlength="120" autocomplete="street-address" placeholder="12 rue des Ailes"
+                /></label>
+                <div class="two">
+                    <label
+                        >Code postal<input
+                            name="zip"
+                            required
+                            inputmode="numeric"
+                            pattern="[0-9]{5}"
+                            maxlength="5"
+                            autocomplete="postal-code"
+                            placeholder="75001"
+                    /></label>
+                    <label>Ville<input name="city" required minlength="2" maxlength="60" autocomplete="address-level2" placeholder="Paris" /></label>
+                </div>
+                <fieldset class="ship">
+                    <legend>Mode de livraison</legend>
+                    <label><input type="radio" name="delivery" value="standard" checked /> Standard · 3 à 5 jours <b id="shipStd">4,90 €</b></label>
+                    <label><input type="radio" name="delivery" value="express" /> Express · 1 à 2 jours <b>8,90 €</b></label>
+                </fieldset>
+                <label
+                    >Numéro de carte<input
+                        name="card"
+                        required
+                        inputmode="numeric"
+                        maxlength="19"
+                        pattern="[0-9 ]{16,19}"
+                        autocomplete="cc-number"
+                        placeholder="4242 4242 4242 4242"
+                /></label>
+                <div class="two">
+                    <label>Expiration<input name="exp" required maxlength="5" inputmode="numeric" autocomplete="cc-exp" placeholder="MM/AA" /></label>
+                    <label
+                        >CVC<input name="cvc" required pattern="[0-9]{3,4}" maxlength="4" inputmode="numeric" autocomplete="cc-csc" placeholder="123"
+                    /></label>
+                </div>
+                <p class="note">
+                    Paiement simulé — carte de test : 4242 4242 4242 4242, date future, CVC libre. Aucun prélèvement, aucune donnée bancaire
+                    conservée.
+                </p>
+                <div class="legal-box">
+                    <b>Récapitulatif avant paiement</b>
+                    <ul id="payRecap"></ul>
+                    <p id="payLines"></p>
+                </div>
+                <label class="check"
+                    ><input type="checkbox" name="cgv" required /> J'ai lu et j'accepte les conditions générales de vente et la politique de
+                    confidentialité, et je reconnais que ma commande vaut obligation de paiement.</label
+                >
+                <p class="err" id="payErr" role="alert" hidden></p>
+                <div class="row">
+                    <button class="btn ghost" id="backCart" type="button">Retour</button>
+                    <button class="btn" id="payBtn" type="submit">Payer <span id="payTotal">0,00 €</span></button>
+                </div>
+            </form>
+
+            <div id="stepDone">
+                <p class="ok">Commande confirmée</p>
+                <h2 id="orderId">—</h2>
+                <p class="muted">Merci ! Cette commande est simulée dans cette page : aucun paiement n'est effectué et aucun e-mail n'est envoyé. Adresse indiquée : <b id="orderEmail">—</b>.</p>
+                <dl id="orderRecap"></dl>
+                <p class="note">
+                    Livraison estimée entre <b id="orderEta">—</b> · carte •••• <span id="orderCard">—</span> · commande du <b id="orderDate">—</b>
+                </p>
+                <p class="note">
+                    Droit de rétractation : vous pouvez annuler jusqu'au <b id="orderWithdraw">—</b> (14 jours après réception), produits non ouverts.
+                    Détails dans les informations de vente.
+                </p>
+                <button class="btn wide" id="newOrder" type="button">Continuer mes achats</button>
+            </div>
+        </dialog>
+
+        <footer>
+            <div class="foot-links">
+                <a href="#livraison">Livraison</a><a href="#retours">Retours</a><a href="#retractation">Rétractation</a><a href="#cgv">CGV</a
+                ><a href="#mentions">Mentions légales</a><a href="#donnees">Données personnelles</a><a href="#cookies">Cookies</a>
+            </div>
+            <b>Page de démonstration non officielle.</b><br />
+            Red Bull est une marque de Red Bull GmbH. Paiement simulé, aucun encaissement. Aucun cookie, aucune image, aucune requête externe.
+        </footer>
+
+        <script>
+            (() => {
+                const $ = (id) => document.getElementById(id);
+                const PRICES = {
+                    'energy drink': 179,
+                    sugarfree: 179,
+                    zero: 179,
+                    plus: 229,
+                    red: 199,
+                    yellow: 199,
+                    blue: 199,
+                    green: 199,
+                    peach: 199,
+                    amber: 199,
+                    coconut: 199,
+                    summer: 199,
+                    winter: 199,
+                    'bitter lemon': 199,
+                    'ginger ale': 199,
+                    lemon: 199,
+                    tonic: 199,
+                    cola: 199,
+                };
+                const eur = (c) => (c / 100).toFixed(2).replace('.', ',') + ' €';
+                const slug = (s) =>
+                    s
+                        .toLowerCase()
+                        .replace(/[^a-z0-9]+/g, '-')
+                        .replace(/^-+|-+$/g, '');
+                const FREE = 2500,
+                    STD = 490,
+                    EXP = 890,
+                    MAXQ = 48;
+                const ML = { plus: 355 };
+                const shop = $('shop'),
+                    form = $('stepForm'),
+                    cartList = $('cartList');
+                const PRODUCTS = {};
+
+                document.querySelectorAll('.card').forEach((card) => {
+                    const h3 = card.querySelector('h3');
+                    const name = h3.firstChild.textContent.trim();
+                    const id = slug(name),
+                        price = PRICES[name.toLowerCase()];
+                    if (!price) return;
+                    PRODUCTS[id] = { name: name, price: price };
+                    const buy = document.createElement('div');
+                    buy.className = 'buy';
+                    const unit = eur((price / (ML[id] || 250)) * 1000);
+                    buy.innerHTML = `<b>${eur(price)}<small>${unit}/L</small><span class='stock'>En stock</span></b><button type='button' data-add='${id}'>Ajouter</button>`;
+                    card.append(buy);
+                });
+
+                let cart = {};
+                try {
+                    cart = JSON.parse(localStorage.getItem('rb-cart')) || {};
+                } catch (e) {
+                    cart = {};
+                }
+                const save = () => {
+                    try {
+                        localStorage.setItem('rb-cart', JSON.stringify(cart));
+                    } catch (e) {}
+                };
+                const count = () => Object.values(cart).reduce((a, b) => a + b, 0);
+                const subtotal = () => Object.keys(cart).reduce((s, id) => s + (PRODUCTS[id] ? PRODUCTS[id].price * cart[id] : 0), 0);
+                const shipFor = (sub, mode) => (mode === 'express' ? EXP : sub >= FREE ? 0 : STD);
+
+                const render = () => {
+                    const ids = Object.keys(cart).filter((id) => PRODUCTS[id]);
+                    cartList.innerHTML = ids
+                        .map(
+                            (id) =>
+                                `<li><span>${PRODUCTS[id].name}</span><span class='q'><button type='button' data-act='dec' data-id='${id}' aria-label='Retirer une unité'>−</button><b>${cart[id]}</b><button type='button' data-act='inc' data-id='${id}' aria-label='Ajouter une unité'>+</button></span><span class='l'>${eur(PRODUCTS[id].price * cart[id])}</span></li>`,
+                        )
+                        .join('');
+                    $('cartEmpty').hidden = ids.length > 0;
+                    $('toCheckout').disabled = ids.length === 0;
+                    const sub = subtotal(),
+                        ship = shipFor(sub, 'standard');
+                    $('sub').textContent = eur(sub);
+                    $('ship').textContent = ship ? eur(ship) : 'Offerte';
+                    $('total').textContent = eur(sub + ship);
+                    $('cartCount').textContent = count();
+                    $('cartSum').textContent = eur(sub);
+                };
+
+                const tabs = Array.from(document.querySelectorAll('.steps li'));
+                const step = (n) => {
+                    $('stepCart').hidden = n !== 1;
+                    $('stepForm').hidden = n !== 2;
+                    $('stepDone').hidden = n !== 3;
+                    tabs.forEach((t, i) => t.classList.toggle('on', i < n));
+                };
+
+                const refreshPay = () => {
+                    const sub = subtotal();
+                    const ship = shipFor(sub, form.delivery.value);
+                    $('shipStd').textContent = sub >= FREE ? 'Offerte' : eur(STD);
+                    $('payTotal').textContent = eur(sub + ship);
+                    $('payRecap').innerHTML = Object.keys(cart)
+                        .filter((id) => PRODUCTS[id])
+                        .map((id) => `<li>${PRODUCTS[id].name} × ${cart[id]} — ${eur(PRODUCTS[id].price * cart[id])}</li>`)
+                        .join('');
+                    $('payLines').textContent =
+                        'Sous-total ' + eur(sub) + ' · Livraison ' + (ship ? eur(ship) : 'offerte') + ' · Total TTC ' + eur(sub + ship);
+                };
+
+                const luhn = (d) => {
+                    let sum = 0,
+                        dbl = false;
+                    for (let i = d.length - 1; i >= 0; i--) {
+                        let x = +d[i];
+                        if (dbl) {
+                            x *= 2;
+                            if (x > 9) x -= 9;
+                        }
+                        sum += x;
+                        dbl = !dbl;
+                    }
+                    return sum % 10 === 0;
+                };
+                const expOk = (v) => {
+                    const p = String(v).split('/');
+                    if (p.length !== 2 || p[0].length !== 2 || p[1].length !== 2) return false;
+                    const mm = +p[0],
+                        yy = +p[1];
+                    if (mm < 1 || mm > 12) return false;
+                    const now = new Date();
+                    return new Date(2000 + yy, mm, 1) > new Date(now.getFullYear(), now.getMonth(), 1);
+                };
+                const err = (m) => {
+                    $('payErr').textContent = m;
+                    $('payErr').hidden = !m;
+                };
+
+                document.addEventListener('click', (e) => {
+                    const b = e.target.closest('[data-add]');
+                    if (!b) return;
+                    const id = b.dataset.add;
+                    if (!PRODUCTS[id]) return;
+                    cart[id] = Math.min(MAXQ, (cart[id] || 0) + 1);
+                    save();
+                    render();
+                    b.textContent = 'Ajouté ✓';
+                    setTimeout(() => {
+                        b.textContent = 'Ajouter';
+                    }, 900);
+                });
+
+                cartList.addEventListener('click', (e) => {
+                    const b = e.target.closest('button[data-act]');
+                    if (!b) return;
+                    const id = b.dataset.id;
+                    if (b.dataset.act === 'inc') cart[id] = Math.min(MAXQ, (cart[id] || 0) + 1);
+                    else if (b.dataset.act === 'dec') {
+                        cart[id] = (cart[id] || 0) - 1;
+                        if (cart[id] <= 0) delete cart[id];
+                    }
+                    save();
+                    render();
+                    refreshPay();
+                });
+
+                const open = () => {
+                    render();
+                    refreshPay();
+                    step(1);
+                    if (!shop.open) shop.showModal();
+                };
+                $('cartBtn').addEventListener('click', open);
+                Array.from(document.querySelectorAll('[data-open-cart]')).forEach((b) => b.addEventListener('click', open));
+                $('closeShop').addEventListener('click', () => shop.close());
+                $('toCheckout').addEventListener('click', () => {
+                    step(2);
+                    refreshPay();
+                });
+                $('backCart').addEventListener('click', () => step(1));
+                $('newOrder').addEventListener('click', () => {
+                    shop.close();
+                    document.getElementById('classiques').scrollIntoView({ behavior: 'smooth' });
+                });
+                Array.from(form.querySelectorAll('input[name=delivery]')).forEach((r) => r.addEventListener('change', refreshPay));
+
+                form.card.addEventListener('input', () => {
+                    const v = form.card.value.replace(/[^0-9]/g, '').slice(0, 16);
+                    form.card.value = v.replace(/([0-9]{4})(?=[0-9])/g, '$1 ');
+                });
+                form.exp.addEventListener('input', () => {
+                    const v = form.exp.value.replace(/[^0-9]/g, '').slice(0, 4);
+                    form.exp.value = v.length > 2 ? v.slice(0, 2) + '/' + v.slice(2) : v;
+                });
+                form.cvc.addEventListener('input', () => {
+                    form.cvc.value = form.cvc.value.replace(/[^0-9]/g, '').slice(0, 4);
+                });
+
+                const complete = (d, payload) => {
+                    const lines = payload.items
+                        .map((it) => `<div><span>${PRODUCTS[it.id].name} × ${it.qty}</span><span>${eur(PRODUCTS[it.id].price * it.qty)}</span></div>`)
+                        .join('');
+                    $('orderRecap').innerHTML =
+                        lines +
+                        `<div><span>Livraison ${d.delivery === 'express' ? 'express' : 'standard'}</span><span>${d.shipping ? eur(d.shipping) : 'Offerte'}</span></div><div><span>Total payé</span><span>${eur(d.total)}</span></div>`;
+                    $('orderId').textContent = d.id;
+                    $('orderEmail').textContent = payload.customer.email;
+                    $('orderCard').textContent = d.last4;
+                    const today = new Date();
+                    $('orderDate').textContent = today.toLocaleDateString('fr-FR', { day: 'numeric', month: 'long', year: 'numeric' });
+                    $('orderWithdraw').textContent = new Date(today.getTime() + 14 * 864e5).toLocaleDateString('fr-FR', {
+                        day: 'numeric',
+                        month: 'long',
+                        year: 'numeric',
+                    });
+                    const opts = { day: 'numeric', month: 'long' };
+                    const a = new Date(Date.now() + d.eta[0] * 864e5);
+                    const b = new Date(Date.now() + d.eta[1] * 864e5);
+                    $('orderEta').textContent = a.toLocaleDateString('fr-FR', opts) + ' et ' + b.toLocaleDateString('fr-FR', opts);
+                    cart = {};
+                    save();
+                    render();
+                    step(3);
+                };
+
+                form.addEventListener('submit', (e) => {
+                    e.preventDefault();
+                    err('');
+                    if (!form.reportValidity()) return;
+                    const digits = form.card.value.replace(/[^0-9]/g, '');
+                    if (digits.length !== 16 || !luhn(digits)) return err('Saisissez un numéro de carte valide de 16 chiffres. Carte de test : 4242 4242 4242 4242.');
+                    if (!expOk(form.exp.value)) return err("Date d'expiration invalide : format MM/AA, dans le futur.");
+                    const items = Object.keys(cart).map((id) => ({ id: id, qty: cart[id] }));
+                    if (!items.length) return err('Votre panier est vide.');
+                    const payload = {
+                        items: items,
+                        customer: {
+                            email: form.email.value.trim(),
+                            name: form.name.value.trim(),
+                            address: form.address.value.trim(),
+                            zip: form.zip.value.trim(),
+                            city: form.city.value.trim(),
+                        },
+                        delivery: form.delivery.value,
+                        cardLast4: digits.slice(-4),
+                        terms: form.cgv.checked,
+                    };
+                    const mode = payload.delivery;
+                    const sub = subtotal();
+                    const shipping = shipFor(sub, mode);
+                    complete(
+                        {
+                            id: 'RB-' + Date.now().toString(36).slice(-4).toUpperCase() + Math.random().toString(36).slice(2, 5).toUpperCase(),
+                            subtotal: sub,
+                            shipping: shipping,
+                            total: sub + shipping,
+                            delivery: mode,
+                            last4: payload.cardLast4,
+                            eta: mode === 'express' ? [1, 2] : [3, 5],
+                        },
+                        payload,
+                    );
+                });
+
+                const openHash = () => {
+                    try {
+                        const el = location.hash ? document.querySelector(location.hash) : null;
+                        if (el && el.tagName === 'DETAILS') el.open = true;
+                    } catch (e) {}
+                };
+                window.addEventListener('hashchange', openHash);
+                openHash();
+
+                render();
+                refreshPay();
+                step(1);
+            })();
+        </script>
+    </body>
+</html>
